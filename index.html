@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мебельная Альтернатива: шкафы и гардеробные на заказ в Химках</title>
+<meta name="description" content="Шкафы-купе, гардеробные и встроенная мебель на заказ. Своё производство, бесплатный замер, 3D-проект, доставка и установка. Химки, Москва и Московская область.">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Мебельная Альтернатива: черновик дизайна сайта">
+<meta property="og:description" content="Главная страница: шкафы и гардеробные на заказ в Химках">
+<meta property="og:url" content="https://orbient.github.io/draft-mebelnaya-alternativa-khimki/">
+<meta property="og:image" content="https://orbient.github.io/draft-mebelnaya-alternativa-khimki/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/montserrat-cyrillic.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Montserrat";src:url("assets/fonts/montserrat-latin.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:"Montserrat";src:url("assets/fonts/montserrat-rub.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20BD}
+
+:root{
+  --bg:#000;
+  --panel:#161514;
+  --text:#f6f1ea;
+  --muted:#aaa49b;
+  --cream:#f4ece2;
+  --ink:#151312;
+  --line:#8d867c;
+  --red:#bf0007;
+  --bronze:#a8946f;
+  --gutter:100px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 16px/26px "Montserrat",Arial,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+::selection{background:var(--bronze);color:#000}
+img,svg{display:block}
+ul{list-style:none}
+.wrap{width:min(1240px,100% - 2*var(--gutter));margin-inline:auto}
+h1,h2{font-weight:500;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:58px;line-height:70px}
+.muted{color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:56px;padding:0 28px;border-radius:3px;background:var(--cream);color:var(--ink);font-size:16px;line-height:1;font-weight:500;white-space:nowrap}
+.btn-line{background:none;color:var(--text);border:1px solid var(--line)}
+.btn svg{width:18px;height:18px}
+.sq{flex:none;display:grid;place-items:center;width:41px;height:41px;border:1px solid var(--line);border-radius:3px}
+.sq svg{width:16px;height:16px}
+.brace{position:absolute;color:var(--bronze);font-weight:300;font-size:27px;line-height:32px;display:flex;align-items:center;gap:2px}
+.brace svg{width:20px;height:12px}
+
+/* логотип */
+.logo{display:flex;align-items:center;gap:14px}
+.logo svg{height:40px;width:auto}
+.logo-name{font-size:15px;line-height:18px;font-weight:500;letter-spacing:-.005em}
+
+/* 1. шапка */
+.head{position:absolute;inset:0 0 auto;z-index:2;background:rgba(10,8,7,.55)}
+.head .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;height:87px}
+.nav{position:absolute;left:52%;top:50%;transform:translate(-50%,-50%);display:flex;gap:30px;font-size:15px;white-space:nowrap}
+.head-phone{font-size:16px;font-weight:500;white-space:nowrap}
+.head-icons{display:none}
+
+/* 2. первый экран */
+.hero{position:relative;height:843px;overflow:hidden;text-align:center}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%}
+.hero img{object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 44% 36% at 50% 44%,rgba(0,0,0,.52) 20%,rgba(0,0,0,0) 100%),linear-gradient(rgba(0,0,0,.22) 0,rgba(0,0,0,.04) 32%,rgba(0,0,0,.02) 66%,rgba(0,0,0,.55) 86%,#000 99%)}
+.hero-in{position:relative;z-index:1;padding:256px 20px 0}
+h1{font-size:66px;line-height:74px}
+.hero p{margin-top:20px;font-size:18px;line-height:28px;color:#e6dfd5}
+.hero .btn{margin-top:32px;width:254px;height:58px}
+
+/* 3. почему мы */
+.why{position:relative;padding-top:196px}
+.why-top{position:relative;height:473px}
+.why-top p{margin-top:16px;font-size:20px;line-height:31px}
+.why .brace{left:528px;top:148px}
+.why-top img{position:absolute;right:34px;top:-86px;height:512px;width:auto}
+.why-list{display:grid;grid-template-columns:repeat(3,368px) auto;align-items:end}
+.why-list li{align-self:start}
+.why-list h3{display:flex;align-items:baseline;gap:11px;font-size:20px;line-height:28px;font-weight:500;letter-spacing:-.015em}
+.why-list b{font-weight:300;font-size:27px;color:var(--bronze)}
+.why-list p{margin-top:12px;max-width:300px}
+.why-list .sq{align-self:end;justify-self:end;margin-bottom:4px}
+
+/* 4. работы и цены */
+.works{padding-top:199px;overflow:hidden;container-type:inline-size}
+.works-head{display:flex;justify-content:space-between;align-items:flex-end}
+.tabs{display:flex;align-items:center;gap:34px;margin-bottom:4px;font-size:16px;white-space:nowrap}
+.tabs .on{border:1px solid var(--line);border-radius:3px;padding:13px 30px}
+.cards{display:flex;justify-content:center;gap:15px;margin-top:54px}
+.card{position:relative;flex:none;width:calc((min(1240px,100cqw - 2*var(--gutter)) - 30px)/3);background:var(--panel);border-radius:2px;overflow:hidden}
+.card img{width:100%;height:418px;object-fit:cover}
+.tag{position:absolute;left:20px;top:0;padding:14px 5px 12px;background:var(--red);color:#fff;font-size:15px;line-height:22px;font-weight:500;writing-mode:vertical-rl;transform:rotate(180deg)}
+.card-in{display:grid;grid-template-columns:1fr auto;column-gap:18px;padding:18px 23px 20px}
+.card-in p{font-size:15px;line-height:22px}
+.card-in h3{margin-top:2px;font-size:16px;line-height:22px;font-weight:500;min-height:44px}
+.price{font-size:18px;line-height:22px;font-weight:600;white-space:nowrap;text-align:right}
+.card .sq{align-self:end;justify-self:end}
+.dots{display:flex;gap:7px;margin-top:12px}
+.dots i{width:19px;height:19px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.works-foot{display:flex;justify-content:space-between;align-items:center;margin-top:44px}
+.arrows{display:flex;gap:13px}
+.arrows span{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#262423}
+.arrows svg{width:20px;height:20px}
+.works-foot .btn{width:299px}
+
+/* 5. под ваш размер */
+.size{padding-top:187px;overflow:hidden}
+.size-head{position:relative;display:grid;grid-template-columns:1fr 298px;align-items:start}
+.size-head p{padding-top:6px}
+.size .brace{left:742px;top:62px}
+.types{display:flex;justify-content:center;gap:22px;margin-top:103px;margin-left:-63px}
+.types li{flex:none;height:156px;border-radius:78px;overflow:hidden;background:var(--panel)}
+.types img{height:156px;width:auto}
+
+/* 6. материалы и цифры */
+.mat{display:grid;grid-template-columns:318px 294px 1fr 298px;padding-top:101px;align-items:start}
+.mat h3{font-size:23px;line-height:31px;font-weight:500;letter-spacing:-.02em}
+.mat p + p{margin-top:14px}
+.mat .btn{width:100%;margin-top:38px}
+.stats{grid-column:4;display:grid;grid-template-columns:1fr 104px;column-gap:40px;row-gap:44px}
+.stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.stats dd{font-size:66px;line-height:66px;font-weight:300;letter-spacing:-.05em;margin-left:-4px}
+.stats dt{margin-top:12px;font-size:15px;line-height:20px;color:var(--muted)}
+
+/* 7. отзыв */
+.review{display:grid;grid-template-columns:718px 452px;align-items:start;padding-top:300px}
+.review > div{padding-top:20px}
+.review img{width:532px;height:auto}
+.label{font-size:16px;line-height:24px;letter-spacing:.12em}
+.review h2,.design h2{font-size:24px;line-height:31px;letter-spacing:-.02em}
+.review h2{margin-top:10px}
+blockquote{margin-top:16px}
+.who{margin-top:14px;font-weight:500}
+.review .btn{width:100%;margin-top:58px}
+
+/* 8. проект */
+.design{container-type:inline-size;display:grid;grid-template-columns:calc(50% + 15px) 1fr;margin-top:132px}
+.design-in{padding:88px 0 0 calc(max(var(--gutter),50cqw - 620px) + 59px)}
+.design-in p{margin-top:16px;max-width:430px}
+.design .btn{width:418px;margin-top:62px}
+.design img{width:100%;height:444px;object-fit:cover}
+
+/* 9. помощь */
+.help{position:relative;overflow:hidden;padding:197px 20px 200px;text-align:center;background:linear-gradient(#000 45%,#22211f)}
+.help p{margin-top:18px;font-size:18px;line-height:28px}
+.help .btn{width:318px;margin-top:30px}
+.help svg{position:absolute}
+.help .art-l{left:calc(50% - 622px);top:284px;width:340px}
+.help .art-r{right:calc(50% - 622px);top:290px;width:290px}
+
+/* 10. подвал */
+.foot .wrap{display:grid;grid-template-columns:1fr auto;padding:72px 0 62px}
+.foot-logo{gap:26px}
+.foot-logo svg{height:115px}
+.foot-logo span{font-size:29px;line-height:38px;font-weight:300;letter-spacing:.01em}
+.call{display:flex;align-items:flex-end;gap:10px;margin-top:62px}
+.call strong{width:343px;height:55px;padding-top:14px;border-bottom:1px solid var(--line);font-size:22px;line-height:28px;font-weight:500}
+.call .btn{height:55px;padding:0 24px}
+.foot-note{margin-top:16px;font-size:15px;line-height:23px}
+.cols{display:grid;grid-template-columns:190px 190px 200px;padding-top:20px}
+.cols h3{font-size:16px;line-height:24px;font-weight:600}
+.cols li{margin-top:14px;font-size:15px;line-height:24px}
+.cols ul{padding-top:4px}
+.ico{display:flex;gap:11px}
+.ico svg{flex:none;width:20px;height:20px;margin-top:2px}
+.area{grid-column:1/-1;align-self:end;margin-top:30px;text-align:right;font-size:15px}
+
+@media (min-width:1280px) and (max-width:1500px){
+  .card:first-child .card-in{padding-right:13px}
+  .card:first-child .price{font-size:16px;letter-spacing:-.03em}
+}
+@media (max-width:1279px){
+  :root{--gutter:48px}
+  h1{font-size:60px;line-height:68px}
+  h2{font-size:46px;line-height:56px}
+  .nav,.head-phone{display:none}
+  .head-icons{display:flex;gap:12px}
+  .brace,.why-list .sq{display:none}
+  .why{padding-top:130px}
+  .why-top{height:430px}
+  .why-top img{right:0;height:440px;top:-60px}
+  .why-list{grid-template-columns:repeat(3,1fr);gap:32px}
+  .works,.size{padding-top:130px}
+  .works-head{flex-direction:column;align-items:flex-start;gap:28px}
+  .tabs{gap:12px 28px;flex-wrap:wrap}
+  .cards{flex-wrap:wrap;width:calc(100% - 2*var(--gutter));margin-inline:auto}
+  .card{width:calc(50% - 8px)}
+  .card:first-child{display:none}
+  .size-head{display:block}
+  .size-head p{max-width:560px;padding-top:20px}
+  .types{margin-top:64px}
+  .mat{grid-template-columns:1fr 1.3fr;gap:32px 48px;padding-top:72px}
+  .stats{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}
+  .review{grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:130px}
+  .review > div{padding-top:0}
+  .review img{width:100%}
+  .design-in{padding:48px 32px 48px var(--gutter)}
+  .design .btn{width:100%;max-width:320px;margin-top:36px}
+  .design img{height:100%;min-height:380px}
+  .help .art-l{left:auto;right:calc(50% + 250px);width:clamp(130px,18vw,220px)}
+  .help .art-r{right:auto;left:calc(50% + 250px);width:clamp(120px,16vw,200px)}
+  .foot .wrap{grid-template-columns:1fr;gap:56px}
+  .area{text-align:left}
+}
+@media (max-width:767px){
+  :root{--gutter:20px}
+  h1{font-size:39px;line-height:45px}
+  h2{font-size:36px;line-height:43px}
+  .head .wrap{height:72px}
+  .logo{gap:12px}
+  .logo svg{height:36px}
+  .hero{height:700px}
+  .hero-in{padding-top:222px}
+  .hero p{margin-top:18px;font-size:16px;line-height:25px}
+  .hero .btn{margin-top:28px}
+  .why{padding-top:72px}
+  .why-top{height:auto}
+  .why-top p{font-size:18px;line-height:28px}
+  .why-top img{position:static;height:auto;width:min(290px,84%);margin:40px auto 44px}
+  .why-list{grid-template-columns:1fr;gap:30px}
+  .why-list p{max-width:none;margin-top:8px}
+  .works,.size{padding-top:96px}
+  .tabs{gap:10px 22px}
+  .tabs .on{padding:8px 20px}
+  .cards{flex-direction:column;gap:16px;width:calc(100% - 40px);margin:32px auto 0}
+  .card{width:100%}
+  .card img{height:auto;aspect-ratio:1/.86}
+  .card:first-child{display:block;order:1}
+  .card-in{padding:16px 18px 18px}
+  .card-in h3{min-height:0}
+  .works-foot{margin-top:24px}
+  .arrows{display:none}
+  .works-foot .btn,.mat .btn,.review .btn,.design .btn{width:100%;max-width:none}
+  .size-head p{padding-top:18px}
+  .types{flex-wrap:wrap;gap:12px;margin:36px auto 0;width:calc(100% - 40px)}
+  .types li{width:calc(50% - 6px);height:auto;border-radius:90px;aspect-ratio:1.18}
+  .types img{width:100%;height:100%;object-fit:cover}
+  .types .copy{display:none}
+  .mat{display:block;padding-top:64px}
+  .mat p{margin-top:14px}
+  .mat .btn{margin-top:26px}
+  .stats{grid-template-columns:1fr 1fr;gap:30px 24px;margin-top:52px}
+  .stats dd{font-size:60px;line-height:60px}
+  .review{display:block;padding-top:96px}
+  .review img{width:min(320px,100%);margin:0 auto 44px}
+  .review .btn{margin-top:28px}
+  .design{display:flex;flex-direction:column-reverse;margin-top:96px}
+  .design-in{padding:32px var(--gutter) 0}
+  .design .btn{margin-top:28px}
+  .design img{height:auto;min-height:0;aspect-ratio:1.35}
+  .help{padding:104px 20px 210px}
+  .help .btn{width:100%;max-width:318px}
+  .help .art-l{left:14px;right:auto;top:auto;bottom:34px;width:168px}
+  .help .art-r{left:auto;right:14px;top:auto;bottom:36px;width:140px}
+  .foot .wrap{display:block;padding:56px 0 44px}
+  .foot-logo{gap:16px}
+  .foot-logo svg{height:72px}
+  .foot-logo span{font-size:21px;line-height:28px}
+  .call{margin-top:36px}
+  .call strong{flex:1;width:auto;font-size:19px;white-space:nowrap}
+  .call .btn{padding:0 16px}
+  .cols{grid-template-columns:1fr 1fr;gap:36px 20px;padding-top:44px}
+  .cols > div:nth-child(3){grid-column:1/-1}
+  .area{margin-top:36px}
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap">
+    <div class="logo">
+      <svg viewBox="68 62 1360 690" aria-hidden="true"><g fill="#bf0007"><path d="M70 68h320l155 442 105-422h-2l24-20h273v20h-83v640h83v17H604v-17h64V110L482 745h-82L212 172v540l28 16h85v17H78v-17h85l26-16V88H70z"/></g><g fill="#f6f1ea"><path d="M990 75h150l222 620 34 33h30v17h-336v-17h58l16-30-62-198H884l-66 212 18 16h40v17H752v-17h38l14-16L992 122zM1008 178l-96 305h188z"/></g></svg>
+      <span class="logo-name">Мебельная<br>Альтернатива</span>
+    </div>
+    <nav aria-label="Главное меню">
+      <ul class="nav">
+        <li>Шкафы-купе</li>
+        <li>Гардеробные</li>
+        <li>Распашные шкафы</li>
+        <li>О компании</li>
+        <li>Отзывы</li>
+        <li>Контакты</li>
+      </ul>
+    </nav>
+    <p class="head-phone">+7 (495) 643-77-84</p>
+    <div class="head-icons" aria-hidden="true">
+      <span class="sq"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"><path d="M2 2.6 4.6 1.5l2 3.6-1.7 1.6c.8 1.9 2.500 3.600 4.400 4.400l1.600-1.700 3.600 2-1.100 2.600c-.3.700-1 1-1.700.9C6.400 14.200 1.800 9.600 1.100 4.300 1 3.600 1.300 2.900 2 2.600z"/></svg></span>
+      <span class="sq"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1 4h14M1 8h14M1 12h14"/></svg></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <picture>
+    <source media="(max-width:767px)" srcset="assets/img/hero-mobile.webp">
+    <img src="assets/img/hero.webp" width="2400" height="1350" alt="Гардеробная со встроенным шкафом до потолка: орех, графитовые двери и подсветка полок">
+  </picture>
+  <div class="hero-in">
+    <h1>Шкафы и гардеробные<br>на заказ</h1>
+    <p>Сделаем под ваш размер, привезём и установим.<br>Химки, Москва и Московская область</p>
+    <span class="btn">Вызвать замерщика</span>
+  </div>
+</section>
+
+<section class="why wrap">
+  <div class="why-top">
+    <h2>Почему<br>Альтернатива</h2>
+    <p class="muted">Делаем мебель сами<br>и даём гарантию 5 лет.</p>
+    <span class="brace" aria-hidden="true">{?}</span>
+    <img src="assets/img/shkaf.webp" width="820" height="1080" alt="Шкаф-купе со светлыми дверями и открытой секцией из ореха">
+  </div>
+  <ul class="why-list">
+    <li>
+      <h3><b aria-hidden="true">1/</b>Своё производство</h3>
+      <p class="muted">Шкаф делают в нашем цеху, поэтому берёмся за ниши, углы и нестандартные размеры.</p>
+    </li>
+    <li>
+      <h3><b aria-hidden="true">2/</b>Выбор материалов</h3>
+      <p class="muted">ЛДСП, МДФ, дерево, зеркало и стекло. Фасады в эмали, шпоне или под лаком.</p>
+    </li>
+    <li>
+      <h3><b aria-hidden="true">3/</b>Замер и 3D-проект</h3>
+      <p class="muted">Бесплатно измерим комнату и покажем, как шкаф встанет на место.</p>
+    </li>
+    <li class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></li>
+  </ul>
+</section>
+
+<section class="works">
+  <div class="works-head wrap">
+    <h2>Наши работы<br>и цены</h2>
+    <ul class="tabs">
+      <li>Шкафы-купе</li>
+      <li>Гардеробные</li>
+      <li>Распашные</li>
+      <li>Мебель на заказ</li>
+      <li class="on">Все</li>
+    </ul>
+  </div>
+  <ul class="cards">
+    <li class="card">
+      <img src="assets/img/rabota-polki-g17.webp" width="806" height="836" alt="Шкаф-купе с дверью под дерево, зеркалом и открытыми радиусными полками сбоку">
+      <span class="tag">Полки</span>
+      <div class="card-in">
+        <div><p class="muted">Шкаф-купе</p><h3>Шкаф-купе с радиусными полками</h3></div>
+        <p class="price">82 000 ₽</p>
+        <div class="dots" aria-hidden="true"><i style="background:#7e5f47"></i><i style="background:#9d9787"></i><i style="background:#1b1a19"></i></div>
+        <span class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="assets/img/rabota-zerkalo-g63.webp" width="806" height="836" alt="Встроенный шкаф-купе с зеркальными дверями в чёрном профиле вдоль коридора">
+      <span class="tag">Зеркало</span>
+      <div class="card-in">
+        <div><p class="muted">Шкаф-купе встроенный</p><h3>Шкаф-купе встройка, зеркальные фасады</h3></div>
+        <p class="price">95 000 ₽</p>
+        <div class="dots" aria-hidden="true"><i style="background:#8b857a"></i><i style="background:#1b1a19"></i></div>
+        <span class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="assets/img/rabota-prihozhaya-g18.webp" width="806" height="836" alt="Прихожая: светлый распашной шкаф до потолка, стена из реек с крючками и мягкая скамья">
+      <span class="tag">3,5 м</span>
+      <div class="card-in">
+        <div><p class="muted">Шкаф распашной</p><h3>Вместительный шкаф в прихожую (дома ПИК)</h3></div>
+        <p class="price">175 000 ₽</p>
+        <div class="dots" aria-hidden="true"><i style="background:#c7b397"></i><i style="background:#4e3c27"></i><i style="background:#221a13"></i></div>
+        <span class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="assets/img/rabota-emal-g32.webp" width="806" height="836" alt="Встроенный распашной шкаф с серыми глянцевыми фасадами и латунными ручками">
+      <span class="tag">Эмаль</span>
+      <div class="card-in">
+        <div><p class="muted">Шкаф распашной встроенный</p><h3>С распашными глянцевыми фасадами в эмали</h3></div>
+        <p class="price">195 000 ₽</p>
+        <div class="dots" aria-hidden="true"><i style="background:#9d8f83"></i><i style="background:#9a7f4f"></i></div>
+        <span class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="assets/img/rabota-klassika-g49.webp" width="806" height="836" alt="Белый классический шкаф с филёнчатыми фасадами и отдельными антресолями">
+      <span class="tag">3,2 м</span>
+      <div class="card-in">
+        <div><p class="muted">Шкаф распашной</p><h3>Встроенный, эмаль, антресоли отдельно, фасады МДФ</h3></div>
+        <p class="price">190 000 ₽</p>
+        <div class="dots" aria-hidden="true"><i style="background:#a5968a"></i><i style="background:#8d5f36"></i></div>
+        <span class="sq" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 13 13 3M5 3h8v8"/></svg></span>
+      </div>
+    </li>
+  </ul>
+  <div class="works-foot wrap">
+    <div class="arrows" aria-hidden="true">
+      <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M17 10H3M8 5l-5 5 5 5"/></svg></span>
+      <span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span>
+    </div>
+    <span class="btn">Смотреть каталог</span>
+  </div>
+</section>
+
+<section class="size">
+  <div class="size-head wrap">
+    <h2>Делаем мебель<br>под ваш размер</h2>
+    <p class="muted">Встроим шкаф в нишу или в угол, соберём гардеробную, сделаем прихожую со скамьёй, стеллаж или тумбу под раковину.</p>
+    <span class="brace" aria-hidden="true">{<svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M1.500 6h17M5 2.500 1.500 6 5 9.500M15 2.500 18.500 6 15 9.500"/></svg>}</span>
+  </div>
+  <ul class="types">
+    <li class="copy" aria-hidden="true"><img src="assets/img/tip-tumba.webp" width="444" height="312" alt=""></li>
+    <li class="copy" aria-hidden="true"><img src="assets/img/tip-stellazh.webp" width="318" height="312" alt=""></li>
+    <li><img src="assets/img/tip-kupe.webp" width="398" height="312" alt="Шкаф-купе"></li>
+    <li><img src="assets/img/tip-raspashnoi.webp" width="318" height="312" alt="Распашной шкаф"></li>
+    <li><img src="assets/img/tip-garderobnaya.webp" width="444" height="312" alt="Гардеробная"></li>
+    <li><img src="assets/img/tip-prihozhaya.webp" width="328" height="312" alt="Прихожая со скамьёй"></li>
+    <li><img src="assets/img/tip-tumba.webp" width="444" height="312" alt="Тумба с раковиной"></li>
+    <li><img src="assets/img/tip-stellazh.webp" width="318" height="312" alt="Стеллаж"></li>
+    <li class="copy" aria-hidden="true"><img src="assets/img/tip-kupe.webp" width="398" height="312" alt=""></li>
+    <li class="copy" aria-hidden="true"><img src="assets/img/tip-raspashnoi.webp" width="318" height="312" alt=""></li>
+  </ul>
+  <div class="mat wrap">
+    <h3>Из чего делаем<br>мебель</h3>
+    <div>
+      <p class="muted">Работаем с ЛДСП, МДФ и деревом. Для дверей есть зеркало, стекло и фотопечать. Фасады из МДФ отделываем эмалью, шпоном или лаком.</p>
+      <p class="muted">В Химках у нас шоу-рум: приезжайте и посмотрите материалы вживую.</p>
+      <span class="btn btn-line">Выбрать материал <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span>
+    </div>
+    <dl class="stats">
+      <div><dt>рейтинг<br>на Яндекс Картах</dt><dd>5,0</dd></div>
+      <div><dt>оценок</dt><dd>76</dd></div>
+      <div><dt>отзыва</dt><dd>62</dd></div>
+      <div><dt>лет гарантии</dt><dd>5</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="review wrap">
+  <img src="assets/img/furnitura.webp" width="1064" height="868" alt="Фурнитура с наших шкафов: медные ручки-скобы, латунные рейлинги и золочёная накладка">
+  <div>
+    <p class="label">ОТЗЫВ</p>
+    <h2>Два шкафа-купе<br>пережили затопление</h2>
+    <blockquote class="muted">«…ранее (2 года назад) заказывала два шкафа - купе в коридор (безупречные), даже после затопления квартиры не разбухло, это говорит об отличном качестве материала.»</blockquote>
+    <p class="who">Светлана У., 3 июля 2025</p>
+    <span class="btn btn-line">Все 62 отзыва <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span>
+  </div>
+</section>
+
+<section class="design">
+  <div class="design-in">
+    <h2>3D-проект бесплатно</h2>
+    <p class="muted">Приедем на замер, подготовим проект, привезём и установим мебель. Доплачивать за это не нужно.</p>
+    <span class="btn btn-line">Заказать проект <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M3 10h14M12 5l5 5-5 5"/></svg></span>
+  </div>
+  <img src="assets/img/proekt-g35.webp" width="1420" height="894" alt="Встроенный шкаф-купе: светлая дверь в чёрном профиле и открытые полки под дерево">
+</section>
+
+<section class="help">
+  <svg class="art-l" viewBox="0 0 300 236" fill="#262423" stroke="#b9b2a8" stroke-width="1.3" stroke-dasharray="3 3" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-11 150 118)"><path d="M58 46 92 32v176l-34-20z"/><path d="M96 31l70 7v164l-70 7z"/><path d="M170 38l62 6v152l-62 6z"/><path d="M236 44l30 26v148l-30-22z"/><path d="M156 104h5v40h-5zM175 104h5v38h-5z"/><path d="M92 26l144 13 30 24-4 4-28-24-142-12z"/></g></svg>
+  <h2>Не знаете, какой<br>шкаф выбрать?</h2>
+  <p class="muted">Подскажем по телефону в будни с 9:00 до 18:00</p>
+  <span class="btn">Позвонить</span>
+  <svg class="art-r" viewBox="0 0 270 214" fill="#262423" stroke="#b9b2a8" stroke-width="1.3" stroke-dasharray="3 3" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-12 80 110)"><path d="M46 34h52a6 6 0 0 1 6 6v140a6 6 0 0 1-6 6H46a4 4 0 0 1-4-4v-34a4 4 0 0 1 4-4h28V76H46a4 4 0 0 1-4-4V38a4 4 0 0 1 4-4z"/></g><g transform="rotate(14 190 108)"><path d="M182 12h20v18h-20z"/><path d="M176 34h32v24h-32z"/><path d="M182 62h20v92h-20z"/><path d="M176 158h32v24h-32z"/><path d="M182 186h20v16h-20z"/><path d="M152 40h20v12h-20zM152 164h20v12h-20z"/></g></svg>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <div class="logo foot-logo">
+        <svg viewBox="68 62 1360 690" aria-hidden="true"><g fill="#bf0007"><path d="M70 68h320l155 442 105-422h-2l24-20h273v20h-83v640h83v17H604v-17h64V110L482 745h-82L212 172v540l28 16h85v17H78v-17h85l26-16V88H70z"/></g><g fill="#f6f1ea"><path d="M990 75h150l222 620 34 33h30v17h-336v-17h58l16-30-62-198H884l-66 212 18 16h40v17H752v-17h38l14-16L992 122zM1008 178l-96 305h188z"/></g></svg>
+        <span>Мебельная<br>Альтернатива</span>
+      </div>
+      <p class="call"><strong>+7 (495) 643-77-84</strong><span class="btn">Позвонить</span></p>
+      <p class="foot-note muted">Назовите размеры ниши или комнаты,<br>и мы посчитаем стоимость.</p>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Мебель</h3>
+        <ul class="muted"><li>Шкафы-купе</li><li>Гардеробные</li><li>Распашные шкафы</li><li>Мебель на заказ</li></ul>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <ul class="muted">
+          <li class="ico"><svg viewBox="0 0 20 20" fill="none" stroke="#f6f1ea" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 17.500 3.600 13.600A7.700 7.700 0 1 1 6.500 16.400z"/><path d="M7.300 6.300c-.9.900-.4 2.600 1.300 4.400 1.800 1.700 3.500 2.200 4.400 1.300l.4-.7-1.900-1.200-.8.700c-.8-.4-1.500-1.100-1.900-1.900l.7-.8-1.300-2z"/></svg>WhatsApp</li>
+          <li class="ico"><svg viewBox="0 0 20 20" fill="none" stroke="#f6f1ea" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.500c.3 5.300 3 8.800 8 8.800V5.500M10 9.700c2.600-.2 4.600-1.700 5.600-4.200M10 9.700c3 0 5.300 1.600 6.500 4.600"/></svg>ВКонтакте</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul class="muted"><li>Химки, ул. Репина, 34</li><li>пн–пт 9:00–18:00</li><li>сб и вс выходной</li></ul>
+      </div>
+      <p class="area muted">Работаем по Москве и Московской области</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
